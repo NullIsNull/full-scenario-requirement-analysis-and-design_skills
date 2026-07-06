@@ -1,0 +1,7 @@
+interface:
+  display_name: "Full Scenario Requirement Design"
+  short_description: "Draft or review Chinese full-scenario designs"
+  default_prompt: "Use $full-scenario-requirement-design to draft, restructure, or review a Chinese full-scenario requirement design document."
+
+policy:
+  allow_implicit_invocation: true
